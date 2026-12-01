@@ -2,6 +2,16 @@
 
 SQL exercises, database models, and database engine implementation sources.
 
+## Choose a database layer
+
+| Start here | What to look for |
+| --- | --- |
+| [SQL exercises](./Lab1/test/lab1_selfcheck.py) | Inspect how the Sakila exercises are checked. |
+| [Schema design](./Lab3/model-snapshot/ER%E5%9B%BE.png) | Open the entity–relationship diagram for the campus trading database. |
+| [Engine internals](./Lab4/rucbase-lab/README.md) | Continue into the C++ database engine and its own build guide. |
+
+## Repository layout
+
 - `Lab1`: Sakila SQL exercises, supplied public sample schema/data, and self-check scripts.
 - `Lab2`: views, stored routines, permissions, and audit-trigger exercises.
 - `Lab3`: campus trading database schema snapshots and reviewed ER/model diagrams.
